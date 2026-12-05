@@ -70,6 +70,68 @@ def _parse_dt(value: str | None) -> datetime | None:
     return dt.astimezone(timezone.utc)
 
 
+UNKNOWN_YEAR = 1  # AnimeSchedule stuurt 0001-01-01 voor een onbekende datum
+
+
+def _known(value: str | None) -> datetime | None:
+    dt = _parse_dt(value)
+    return dt if dt and dt.year > UNKNOWN_YEAR else None
+
+
+def held_back(item: dict) -> bool:
+    """
+    Of de aflevering op dit tijdstip wordt tegengehouden in plaats van uitkomt.
+    AnimeSchedule laat een uitgestelde aflevering elke week terugkomen tot hij
+    uitkomt: 'delayed-air' in de week waarin hij gepland stond, en daarna alleen
+    met delayedText zolang het tijdstip binnen de uitstelperiode valt.
+    """
+    if (item.get("airingStatus") or "").lower() == "delayed-air":
+        return True
+    if not item.get("delayedText"):
+        return False
+    start = _parse_dt(item.get("episodeDate"))
+    if not start:
+        return False
+    since, until = _known(item.get("delayedFrom")), _known(item.get("delayedUntil"))
+    return (since is None or start >= since) and (until is None or start < until)
+
+
+def pick_releases(items: list[dict], now: datetime | None = None) -> list[tuple[dict, dict | None]]:
+    """
+    Kiest per aflevering één regel uit alle opgehaalde weken.
+    Voorkeur: een tijdstip waarop hij echt uitkomt. Wordt hij overal tegengehouden,
+    dan het eerstvolgende tijdstip vanaf nu (anders het laatste bekende).
+    Geeft (gekozen regel, oorspronkelijk geplande regel of None) terug.
+    """
+    now = now or datetime.now(timezone.utc)
+    groups: dict[str, list[dict]] = {}
+    for it in items:
+        if not _parse_dt(it.get("episodeDate")):
+            continue
+        groups.setdefault(_uid(it), []).append(it)
+
+    picked = []
+    for group in groups.values():
+        group.sort(key=lambda it: _parse_dt(it["episodeDate"]))
+        airing = [it for it in group if not held_back(it)]
+        if airing:
+            choice = airing[0]
+        else:
+            upcoming = [it for it in group if _parse_dt(it["episodeDate"]) >= now]
+            choice = upcoming[0] if upcoming else group[-1]
+        held = [it for it in group if held_back(it) and it is not choice]
+        picked.append((choice, held[0] if held else None))
+    picked.sort(key=lambda pair: _parse_dt(pair[0]["episodeDate"]))
+    return picked
+
+
+def _uid(item: dict) -> str:
+    route = (item.get("route") or "").strip()
+    title = item.get("english") or item.get("title") or item.get("romaji") or route or "Onbekend"
+    uid_src = f"{route or title}-ep{item.get('episodeNumber')}-dub"
+    return hashlib.sha1(uid_src.encode()).hexdigest() + "@anime-dub-calendar"
+
+
 def _fmt(dt: datetime) -> str:
     return dt.strftime("%Y%m%dT%H%M%SZ")
 
@@ -194,15 +256,12 @@ def build_ics(items: list[dict], include_routes: set[str] | None = None,
     if color:
         lines.append(f"X-APPLE-CALENDAR-COLOR:{color}")  # beginkleur in iOS/macOS
 
-    seen_uids = set()
-    for it in items:
+    for it, original in pick_releases(items):
         route = (it.get("route") or "").strip()
         if include_routes and route not in include_routes:
             continue
 
         start = _parse_dt(it.get("episodeDate"))
-        if not start:
-            continue
 
         title = it.get("english") or it.get("title") or it.get("romaji") or route or "Onbekend"
         ep = it.get("episodeNumber")
@@ -210,8 +269,8 @@ def build_ics(items: list[dict], include_routes: set[str] | None = None,
         length = it.get("lengthMin") or DEFAULT_LENGTH_MIN
         end = start + timedelta(minutes=int(length))
 
-        status = (it.get("airingStatus") or it.get("status") or "").lower()
-        delayed = it.get("delayedText") or ("delayed" in status and "Uitgesteld")
+        # ⏸ alleen zolang de nieuwe datum niet vaststaat
+        delayed = held_back(it) and (it.get("delayedText") or "Uitgesteld")
 
         summary = f"{title} (Dub)"
         if ep:
@@ -227,6 +286,11 @@ def build_ics(items: list[dict], include_routes: set[str] | None = None,
             desc.append(f"Te zien op: {services}")
         if delayed:
             desc.append(f"Status: {delayed}")
+        if original:
+            planned = _parse_dt(original["episodeDate"]).strftime("%d-%m-%Y %H:%M")
+            desc.append(f"Uitgesteld, stond eerst gepland op {planned} UTC")
+            if delayed:
+                desc.append("Nieuwe datum is een schatting tot de dienst hem bevestigt.")
         if it.get("title") and it.get("title") != title:
             desc.append(f"Titel: {it['title']}")
         if streams:
@@ -236,11 +300,7 @@ def build_ics(items: list[dict], include_routes: set[str] | None = None,
         if page:
             desc.append(page)
 
-        uid_src = f"{route or title}-ep{ep}-dub"
-        uid = hashlib.sha1(uid_src.encode()).hexdigest() + "@anime-dub-calendar"
-        if uid in seen_uids:
-            continue
-        seen_uids.add(uid)
+        uid = _uid(it)
 
         ev = [
             "BEGIN:VEVENT",

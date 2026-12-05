@@ -22,6 +22,9 @@ https://rashruf.github.io/anime-dub-calendar/anime-dubs.ics
 - Er wordt alleen gecommit als het schema echt verandert.
 - Mislukt de API, dan blijft de vorige agenda online staan.
 - Stabiele UID per aflevering: verschuift een release, dan verplaatst het event.
-- Uitgestelde afleveringen krijgen ⏸ in de titel; events staan op "vrij".
+- Uitgestelde afleveringen schuiven mee naar de week waarin AnimeSchedule ze opnieuw
+  inplant; de oorspronkelijke datum staat in de beschrijving. ⏸ in de titel betekent
+  dat de nieuwe datum nog niet vaststaat. Events staan op "vrij".
+- Tests: `python -m unittest test_dubcal`.
 - Lokaal testen: `pip install requests`, `$env:ANIMESCHEDULE_TOKEN="..."`,
   `python build.py`, bekijk `docs\anime-dubs.ics`.

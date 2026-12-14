@@ -9,49 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 X-APPLE-CALENDAR-COLOR:#34C759
 BEGIN:VEVENT
-UID:0890ae1aef8a144a10f6b86420ec87b26f7f21ed@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261204T120100Z
-DTEND:20261204T122400Z
-SUMMARY:Devils' Crest (Dub) – Ep 6
-LOCATION:Prime Video\, Apple TV
-DESCRIPTION:Te zien op: Prime Video\, Apple TV\nTitel: Demons' Crest\n\nPri
- me Video: https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW\nAp
- ple TV: https://apple.co/488VHuU\nhttps://animeschedule.net/anime/demons-c
- rest
-URL:https://animeschedule.net/anime/demons-crest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:dca6a876656be768df4354361115483dc1b5397f@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261205T150000Z
-DTEND:20261205T152500Z
-SUMMARY:The Seven Knights of the Marronnier Kingdom (Dub) – Ep 10/20
-LOCATION:Prime Video\, Apple TV
-DESCRIPTION:Te zien op: Prime Video\, Apple TV\nTitel: Marronnier Oukoku no
-  Shichinin no Kishi\n\nPrime Video: https://www.amazon.com/Seven-Knights-M
- arronnier-Kingdom/dp/B0HF9RBZL7\nApple TV: https://apple.co/4zf2E9b\nhttps
- ://animeschedule.net/anime/marronnier-oukoku-no-shichinin-no-kishi
-URL:https://animeschedule.net/anime/marronnier-oukoku-no-shichinin-no-kishi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:afe52840cc81eb13d41b2590edfad2232a50d5ab@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261206T143000Z
-DTEND:20261206T145400Z
-SUMMARY:Tank Chair (Dub) – Ep 10/12
-LOCATION:Prime Video\, Apple TV
-DESCRIPTION:Te zien op: Prime Video\, Apple TV\n\nPrime Video: https://www.
- amazon.com/gp/video/detail/B0HJ87ZPRP\nApple TV: https://apple.co/4j94cN9\
- nhttps://animeschedule.net/anime/tank-chair
-URL:https://animeschedule.net/anime/tank-chair
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e5106379469ccb88bf33853d4f9092b1c379c625@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261211T120100Z
 DTEND:20261211T122400Z
 SUMMARY:Devils' Crest (Dub) – Ep 7
@@ -65,7 +24,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af785a22c22656267d1b1d55360d2323c3335ff2@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261212T150000Z
 DTEND:20261212T152500Z
 SUMMARY:⏸ The Seven Knights of the Marronnier Kingdom (Dub) – Ep 11/20
@@ -80,7 +39,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5880441cf7d868936d988d6e01d7d54619071e88@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261213T143000Z
 DTEND:20261213T145400Z
 SUMMARY:Tank Chair (Dub) – Ep 11/12
@@ -93,7 +52,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:013da12c6b8a480c0e8c821d9461712d48f0afb1@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261218T120100Z
 DTEND:20261218T122400Z
 SUMMARY:Devils' Crest (Dub) – Ep 8
@@ -107,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e78c8f4a4b8dd45e03f9bde432669a03a85ce80d@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261220T143000Z
 DTEND:20261220T145400Z
 SUMMARY:Tank Chair (Dub) – Ep 12/12
@@ -120,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0e87220fa3db407f7cb86441e6f0bb9df8d0c92a@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261225T120100Z
 DTEND:20261225T122400Z
 SUMMARY:Devils' Crest (Dub) – Ep 9
@@ -134,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c1459dd61f26b67a2bbfc6ab1170b46cbc540d29@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261226T150000Z
 DTEND:20261226T152500Z
 SUMMARY:The Seven Knights of the Marronnier Kingdom (Dub) – Ep 12/20
@@ -148,7 +107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:593792269aeb15d719481129fb57e1b1fb35293e@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20270101T120100Z
 DTEND:20270101T122400Z
 SUMMARY:Devils' Crest (Dub) – Ep 10
@@ -162,10 +121,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:56ade41c3a54d829f027cb72735568fe2df6d77a@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20270102T150000Z
 DTEND:20270102T152500Z
 SUMMARY:The Seven Knights of the Marronnier Kingdom (Dub) – Ep 13/20
+LOCATION:Prime Video\, Apple TV
+DESCRIPTION:Te zien op: Prime Video\, Apple TV\nTitel: Marronnier Oukoku no
+  Shichinin no Kishi\n\nPrime Video: https://www.amazon.com/Seven-Knights-M
+ arronnier-Kingdom/dp/B0HF9RBZL7\nApple TV: https://apple.co/4zf2E9b\nhttps
+ ://animeschedule.net/anime/marronnier-oukoku-no-shichinin-no-kishi
+URL:https://animeschedule.net/anime/marronnier-oukoku-no-shichinin-no-kishi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5213aab334e97a4694dd1f90f9efe4b040e012@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270108T120100Z
+DTEND:20270108T122400Z
+SUMMARY:Devils' Crest (Dub) – Ep 11
+LOCATION:Prime Video\, Apple TV
+DESCRIPTION:Te zien op: Prime Video\, Apple TV\nTitel: Demons' Crest\n\nPri
+ me Video: https://www.primevideo.com/detail/0J35D20PPSSNACER7Z6BEAHQFW\nAp
+ ple TV: https://apple.co/488VHuU\nhttps://animeschedule.net/anime/demons-c
+ rest
+URL:https://animeschedule.net/anime/demons-crest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:353c7975534be8019c27142b610c36804cfebc53@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270109T150000Z
+DTEND:20270109T152500Z
+SUMMARY:The Seven Knights of the Marronnier Kingdom (Dub) – Ep 14/20
 LOCATION:Prime Video\, Apple TV
 DESCRIPTION:Te zien op: Prime Video\, Apple TV\nTitel: Marronnier Oukoku no
   Shichinin no Kishi\n\nPrime Video: https://www.amazon.com/Seven-Knights-M

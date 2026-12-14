@@ -9,80 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 X-APPLE-CALENDAR-COLOR:#30B0C7
 BEGIN:VEVENT
-UID:87cd8bacb75ed7737cb391e3c1fae3aa52538e71@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261203T023000Z
-DTEND:20261203T024200Z
-SUMMARY:KAMUI: He's Behind You (Dub) – Ep 12/12
-LOCATION:OceanVeil
-DESCRIPTION:Te zien op: OceanVeil\nTitel: Ushiro no Shoumen Kamui-san\n\nOc
- eanVeil: https://oceanveil.net/anime_titles/463\nhttps://animeschedule.net
- /anime/ushiro-no-shoumen-kamui-san
-URL:https://animeschedule.net/anime/ushiro-no-shoumen-kamui-san
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:03e1e5a98e66a8ba84670abda13e210ea7b0d22c@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261203T040000Z
-DTEND:20261203T040300Z
-SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 4/12
-LOCATION:OceanVeil
-DESCRIPTION:Te zien op: OceanVeil\nTitel: Ingoku Danchi\n\nOceanVeil: https
- ://oceanveil.net/anime_titles/411\nhttps://animeschedule.net/anime/ingoku-
- danchi
-URL:https://animeschedule.net/anime/ingoku-danchi
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:cdf5e4e17727a1f92d614801752edf55eabd39ed@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261205T180000Z
-DTEND:20261205T182300Z
-SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 6/12
-LOCATION:OceanVeil\, Bilibili
-DESCRIPTION:Te zien op: OceanVeil\, Bilibili\nTitel: Seitokai ni mo Ana wa 
- Aru!\n\nOceanVeil: https://oceanveil.net/anime_titles/541\nBilibili: https
- ://www.bilibili.tv/en/media/2433041\nhttps://animeschedule.net/anime/seito
- kai-ni-mo-ana-wa-aru
-URL:https://animeschedule.net/anime/seitokai-ni-mo-ana-wa-aru
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ebfe6c5ffdfad2eb7d902ce15998ea6571a9212e@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261206T160100Z
-DTEND:20261206T160800Z
-SUMMARY:Now That I Can Control Reality with a Mouse Cursor\, I'm Gonna Clic
- k Away on the Girls! (Dub) – Ep 8/8
-LOCATION:OceanVeil
-DESCRIPTION:Te zien op: OceanVeil\nTitel: Mouse Cursor de Genjitsu wo Sousa
-  Dekiru You ni Natta node\, Onna no Ko wo Ippai Click Shimaasu\n\nOceanVei
- l: https://oceanveil.net/anime_titles/522\nhttps://animeschedule.net/anime
- /mouse-cursor-de-genjitsu-wo-sousa-dekiru-you-ni-natta-node-onna-no-ko-wo-
- ippai-click-shimaasu
-URL:https://animeschedule.net/anime/mouse-cursor-de-genjitsu-wo-sousa-dekir
- u-you-ni-natta-node-onna-no-ko-wo-ippai-click-shimaasu
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:5d2ef4fd71bc7603f8a14568343dace374c19951@anime-dub-calendar
-DTSTAMP:20261213T132047Z
-DTSTART:20261206T160600Z
-DTEND:20261206T161300Z
-SUMMARY:The Lonely Snow Widow and the Cursed Ring (Dub) – Ep 8/8
-LOCATION:OceanVeil
-DESCRIPTION:Te zien op: OceanVeil\nTitel: Hitozukiai ga Nigate na Miboujin 
- no Yukionna-san to Noroi no Yubiwa\n\nOceanVeil: https://oceanveil.net/ani
- me_titles/524\nhttps://animeschedule.net/anime/hitozukiai-ga-nigate-na-mib
- oujin-no-yukionna-san-to-noroi-no-yubiwa
-URL:https://animeschedule.net/anime/hitozukiai-ga-nigate-na-miboujin-no-yuk
- ionna-san-to-noroi-no-yubiwa
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:c0bf73eb72783c4894244748776cbbcf8e27d7a8@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261210T040000Z
 DTEND:20261210T040300Z
 SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 5/12
@@ -95,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c09043090a8526ef06695ad2888b7e0a491f384c@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261212T180000Z
 DTEND:20261212T182300Z
 SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 7/12
@@ -109,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:051d49b9d92a2c18a593c18dda1b59b4f77842bd@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261217T040000Z
 DTEND:20261217T040300Z
 SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 6/12
@@ -121,8 +49,21 @@ URL:https://animeschedule.net/anime/ingoku-danchi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:718130636d33a147418a4351bb48c6bb8314a844@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20261219T023000Z
+DTEND:20261219T024200Z
+SUMMARY:My Girlfriend's Friend (Dub) – Ep 1/12
+LOCATION:OceanVeil
+DESCRIPTION:Te zien op: OceanVeil\nTitel: Kanojo no Tomodachi\n\nOceanVeil:
+  https://oceanveil.net/anime_titles/538\nhttps://animeschedule.net/anime/k
+ anojo-no-tomodachi
+URL:https://animeschedule.net/anime/kanojo-no-tomodachi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:0ebeae90e6646e2c98514c616000bbde53be2a3d@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261219T180000Z
 DTEND:20261219T182300Z
 SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 8/12
@@ -136,7 +77,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ea4dca865a345884bc38dd34ed30a06e89bdf640@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261224T040000Z
 DTEND:20261224T040300Z
 SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 7/12
@@ -148,8 +89,21 @@ URL:https://animeschedule.net/anime/ingoku-danchi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:724c48a129709f3893d709c64b26c0ce43c704ec@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20261226T023000Z
+DTEND:20261226T024200Z
+SUMMARY:My Girlfriend's Friend (Dub) – Ep 2/12
+LOCATION:OceanVeil
+DESCRIPTION:Te zien op: OceanVeil\nTitel: Kanojo no Tomodachi\n\nOceanVeil:
+  https://oceanveil.net/anime_titles/538\nhttps://animeschedule.net/anime/k
+ anojo-no-tomodachi
+URL:https://animeschedule.net/anime/kanojo-no-tomodachi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:9c2963fc949099a4639608387901d816f6e7dca1@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261226T180000Z
 DTEND:20261226T182300Z
 SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 9/12
@@ -163,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e47ae45f89c878df94b4e7d8deed2bd27adbb4c8@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20261231T040000Z
 DTEND:20261231T040300Z
 SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 8/12
@@ -175,11 +129,64 @@ URL:https://animeschedule.net/anime/ingoku-danchi
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2b476bfc2789ed4ae2fb72cf90f2835887dc28f1@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270102T023000Z
+DTEND:20270102T024200Z
+SUMMARY:My Girlfriend's Friend (Dub) – Ep 3/12
+LOCATION:OceanVeil
+DESCRIPTION:Te zien op: OceanVeil\nTitel: Kanojo no Tomodachi\n\nOceanVeil:
+  https://oceanveil.net/anime_titles/538\nhttps://animeschedule.net/anime/k
+ anojo-no-tomodachi
+URL:https://animeschedule.net/anime/kanojo-no-tomodachi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:d6e871f6c265760394af2feab61dd7c65931e157@anime-dub-calendar
-DTSTAMP:20261213T132047Z
+DTSTAMP:20261214T050033Z
 DTSTART:20270102T180000Z
 DTEND:20270102T182300Z
 SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 10/12
+LOCATION:OceanVeil\, Bilibili
+DESCRIPTION:Te zien op: OceanVeil\, Bilibili\nTitel: Seitokai ni mo Ana wa 
+ Aru!\n\nOceanVeil: https://oceanveil.net/anime_titles/541\nBilibili: https
+ ://www.bilibili.tv/en/media/2433041\nhttps://animeschedule.net/anime/seito
+ kai-ni-mo-ana-wa-aru
+URL:https://animeschedule.net/anime/seitokai-ni-mo-ana-wa-aru
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:625af3581a3b5ea148c43e0d3847df04924d5ce7@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270107T040000Z
+DTEND:20270107T040300Z
+SUMMARY:Ingoku Danchi: Deviant's Apartment Complex (Dub) – Ep 9/12
+LOCATION:OceanVeil
+DESCRIPTION:Te zien op: OceanVeil\nTitel: Ingoku Danchi\n\nOceanVeil: https
+ ://oceanveil.net/anime_titles/411\nhttps://animeschedule.net/anime/ingoku-
+ danchi
+URL:https://animeschedule.net/anime/ingoku-danchi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:527ced884b346834c94e2c40b5fc07a26e1a5eae@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270109T023000Z
+DTEND:20270109T024200Z
+SUMMARY:My Girlfriend's Friend (Dub) – Ep 4/12
+LOCATION:OceanVeil
+DESCRIPTION:Te zien op: OceanVeil\nTitel: Kanojo no Tomodachi\n\nOceanVeil:
+  https://oceanveil.net/anime_titles/538\nhttps://animeschedule.net/anime/k
+ anojo-no-tomodachi
+URL:https://animeschedule.net/anime/kanojo-no-tomodachi
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adbf4aa95630cfb676f0499275c765c0da547bb8@anime-dub-calendar
+DTSTAMP:20261214T050033Z
+DTSTART:20270109T180000Z
+DTEND:20270109T182300Z
+SUMMARY:Even the Student Council Has Its Holes! (Dub) – Ep 11/12
 LOCATION:OceanVeil\, Bilibili
 DESCRIPTION:Te zien op: OceanVeil\, Bilibili\nTitel: Seitokai ni mo Ana wa 
  Aru!\n\nOceanVeil: https://oceanveil.net/anime_titles/541\nBilibili: https

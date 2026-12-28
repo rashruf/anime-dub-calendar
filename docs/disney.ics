@@ -9,23 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 X-APPLE-CALENDAR-COLOR:#007AFF
 BEGIN:VEVENT
-UID:20a7a22717e740b81bee43f47163bd32c992b381@anime-dub-calendar
-DTSTAMP:20261227T203835Z
-DTSTART:20261218T170000Z
-DTEND:20261218T172300Z
-SUMMARY:Tokyo Revengers: War of the Three Titans Arc (Dub) – Ep 12/13
-LOCATION:Disney+\, Hulu\, Apple TV
-DESCRIPTION:Te zien op: Disney+\, Hulu\, Apple TV\nTitel: Tokyo Revengers: 
- Santen Sensou-hen\n\nDisney+: https://www.disneyplus.com/browse/entity-d45
- b72d4-3c8d-4961-960a-c0c182890189\nHulu: https://www.hulu.com/series/tokyo
- -revengers-1a195a35-e19c-4e36-b609-3b1c451f6ce4\nApple TV: https://apple.c
- o/4zakgTx\nhttps://animeschedule.net/anime/tokyo-revengers-zoku-hen
-URL:https://animeschedule.net/anime/tokyo-revengers-zoku-hen
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2b4294bafd6dcbe0239b89e10712432cabddd30a@anime-dub-calendar
-DTSTAMP:20261227T203835Z
+DTSTAMP:20261228T010134Z
 DTSTART:20261223T080100Z
 DTEND:20261223T082600Z
 SUMMARY:Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (Dub
@@ -41,7 +26,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:68999490af0919ab9e803e30c16b01f9206f04e0@anime-dub-calendar
-DTSTAMP:20261227T203835Z
+DTSTAMP:20261228T010134Z
 DTSTART:20261225T170000Z
 DTEND:20261225T172300Z
 SUMMARY:Tokyo Revengers: War of the Three Titans Arc (Dub) – Ep 13/13
@@ -56,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c276f78b245fd6f28ba6aa24c92c1016a79165e6@anime-dub-calendar
-DTSTAMP:20261227T203835Z
+DTSTAMP:20261228T010134Z
 DTSTART:20261230T080100Z
 DTEND:20261230T082600Z
 SUMMARY:Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (Dub
@@ -72,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:630931389e19f7ed76370c8faf9a1bc3fa14e8db@anime-dub-calendar
-DTSTAMP:20261227T203835Z
+DTSTAMP:20261228T010134Z
 DTSTART:20270106T080100Z
 DTEND:20270106T082600Z
 SUMMARY:Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (Dub
@@ -88,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c88dc0257d8ab5874fa3cbd02aabcc70050176aa@anime-dub-calendar
-DTSTAMP:20261227T203835Z
+DTSTAMP:20261228T010134Z
 DTSTART:20270113T080100Z
 DTEND:20270113T082600Z
 SUMMARY:Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (Dub
@@ -100,6 +85,39 @@ DESCRIPTION:Te zien op: Disney+\, Hulu\n\nDisney+: https://www.disneyplus.c
  .net/anime/disney-twisted-wonderland-episode-of-savanaclaw
 URL:https://animeschedule.net/anime/disney-twisted-wonderland-episode-of-sa
  vanaclaw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ef7d9a13262af6e50f0418e9c1253774525f5ce@anime-dub-calendar
+DTSTAMP:20261228T010134Z
+DTSTART:20270120T080100Z
+DTEND:20270120T082600Z
+SUMMARY:Disney Twisted-Wonderland The Animation: Episode of Savanaclaw (Dub
+ ) – Ep 5/8
+LOCATION:Disney+\, Hulu
+DESCRIPTION:Te zien op: Disney+\, Hulu\n\nDisney+: https://www.disneyplus.c
+ om/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5\nHulu: https://www.h
+ ulu.com/series/f81ee1cb-3794-4631-a8ff-adcf2c10e1f5\nhttps://animeschedule
+ .net/anime/disney-twisted-wonderland-episode-of-savanaclaw
+URL:https://animeschedule.net/anime/disney-twisted-wonderland-episode-of-sa
+ vanaclaw
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23d70577a474afc7ba4b86ab86c271a37919406d@anime-dub-calendar
+DTSTAMP:20261228T010134Z
+DTSTART:20270122T080100Z
+DTEND:20270122T082500Z
+SUMMARY:Mission: Yozakura Family 2nd Season Part 2 (Dub) – Ep 12/12
+LOCATION:Disney+\, Hulu\, Apple TV
+DESCRIPTION:Te zien op: Disney+\, Hulu\, Apple TV\nTitel: Yozakura-san Chi 
+ no Daisakusen 2nd Season Part 2\n\nDisney+: https://www.disneyplus.com/bro
+ wse/entity-0113d236-c3a2-4098-a663-bdb5979bfb74\nHulu: https://www.hulu.co
+ m/series/ac689bea-f955-4d95-8693-7b87b5a309cb\nApple TV: https://apple.co/
+ 4mqVhWP\nhttps://animeschedule.net/anime/yozakura-san-chi-no-daisakusen-2n
+ d-season-part-2
+URL:https://animeschedule.net/anime/yozakura-san-chi-no-daisakusen-2nd-seas
+ on-part-2
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
